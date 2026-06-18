@@ -1,0 +1,6 @@
+smiles,eps,,,,,,
+*CC(*)C,2.25,,,,,,
+*C1CCC(CC2CCC(N3C(=O)C4=C(C=C(C(C5=CC6=C(C=C5)C(=O)N(*)C6=O)(C(F)(F)F)C(F)(F)F)C=C4)C3=O)CC2)CC1,3,,,,,,
+*NCCCCCC(*)=O,4.00,,,,,,
+*NC(=S)NC1=CC=C(CC2=CC=C(*)C=C2)C=C1,4.5,,,,,,
+

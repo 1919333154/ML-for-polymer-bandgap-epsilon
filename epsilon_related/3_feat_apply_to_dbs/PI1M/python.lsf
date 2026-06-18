@@ -1,0 +1,14 @@
+#!/bin/bash
+#BSUB -J rdkit_pi1m              # 设置作业名称
+#BSUB -q normal                  # 指定提交的队列 (根据你的超算实际队列名修改，如 cpu / regular)
+#BSUB -n 24                      # 申请 24 个 CPU 核心 (可以根据 PI1M 数据量自行调整)
+#BSUB -R "span[hosts=1]"         # 强制这 24 个核心在同一个物理节点上，避免跨节点通信开销
+#BSUB -o %J.out                  # 标准输出文件 (%J 会自动替换为作业 ID)
+#BSUB -e %J.err                  # 错误日志文件
+
+# 激活含有 rdkit 和 pandas 运行环境的 conda 环境
+# 替换为你在集群上的具体虚拟环境激活路径
+source /opt/miniconda3/bin/activate gnn_env
+
+# 运行刚才写好的集群 Python 脚本
+python run_hpc_lsf.py

@@ -1,0 +1,5 @@
+smiles,bandgap,Unnamed: 2,Unnamed: 3,Unnamed: 4,Unnamed: 5,Unnamed: 6,Predicted_Bandgap
+*C1=CC=C(OC2=CC=C(N3C(=O)C4=C(C=C5C(=O)N(*)C(=O)C5=C4)C3=O)C=C2)C=C1,2.5,,,,,,2.4093316
+*C1CCC(CC2CCC(N3C(=O)C4=C(C=C(C(C5=CC6=C(C=C5)C(=O)N(*)C6=O)(C(F)(F)F)C(F)(F)F)C=C4)C3=O)CC2)CC1,3.8,,,,,,3.5431154
+*=C[C@H]1C[C@@H](C=*)[C@@H]2C(=O)N(C3=CC=C(C(=O)C4=CC=CC=C4)C=C3)C(=O)[C@H]12,4.25,,,,,,4.196585
+*CC(*)C,6.0,,,,,,6.430633
