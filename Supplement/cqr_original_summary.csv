@@ -1,0 +1,3 @@
+model,method,target_coverage,actual_coverage,avg_pi_width,conformal_correction
+epsilon,CQR,90%,0.822429906542056,1.975969577628877,0.1236501464843752
+bandgap,CQR,90%,0.9216152019002375,1.883534520999111,0.18184401611328146
